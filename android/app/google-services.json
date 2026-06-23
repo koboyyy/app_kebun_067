@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "768479998698",
+    "project_id": "kebun-sawit-koperasi-xyz-1513b",
+    "storage_bucket": "kebun-sawit-koperasi-xyz-1513b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768479998698:android:cb96f97e9a985774d55d93",
+        "android_client_info": {
+          "package_name": "com.example.app_kebun_067"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqZUTZXeRKWrCb9F2J4wQ4GGnrv5gNkeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
